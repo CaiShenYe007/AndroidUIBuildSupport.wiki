@@ -2,19 +2,19 @@ Welcome to the AndroidUIBuildSupport wiki!
 
 This lib project can help Android developers build ui once run on all size screens.
 
-### First, confirm the base size of your ui, set params in SupportDisplay.java:
- BASIC_SCREEN_WIDTH (default 640f)
- BASIC_SCREEN_HEIGHT (default 960f)
- BASIC_DENSITY (default 2.0f)
+### First, confirm the base size of your ui according to UI design, set params below in SupportDisplay.java:<br>
+ BASIC_SCREEN_WIDTH (default 640f)<br>
+ BASIC_SCREEN_HEIGHT (default 960f)<br>
+ BASIC_DENSITY (default 2.0f)<br>
 
 ### Second, Call the "SupportDisplay.initLayoutSetParams(this)" method in your APP entrance, such as onCreate() of SplashActivity or Application. Then Create your Activities extends UIBuildBaseActivity and BaseFragment extends UIBuildBaseFragment.
 
-For example:
-     `public class LoginActivity extends BaseActivity {
+For example:<br>
+`
+public class LoginActivity extends BaseActivity {
 	
 	public LoginActivity() {
 		super(R.id.rl_login_bg);
-
 	}
 
 	@Override
@@ -23,14 +23,15 @@ For example:
 		setContentView(R.layout.activity_login);`
 
 
-### Third, write layout.xml files. 
-Make an ID for the root layout.
-Set the widget sizes(width, height, margin, padding...) by "px" instead of "dp" according to UI design.
-TextSize unit use "sp".
-Drawables should be put in "drawable-nodpi" folder.
+### Third, write layout.xml files. <br>
+Make an ID for the root layout.<br>
+Set the widget sizes(width, height, margin, padding...) by "px" instead of "dp" according to UI design.<br>
+TextSize unit use "sp".<br>
+Drawables should be put in "drawable-nodpi" folder.<br>
 
-For example:
-     `<?xml version="1.0" encoding="utf-8"?>
+For example:<br>
+`     
+<?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/rl_login_bg"
